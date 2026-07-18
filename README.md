@@ -25,4 +25,4 @@ cd infra/terraform/cloudflare
 terraform init && terraform plan && terraform apply
 ```
 
-import ブロックは `main.tf` に記載済み。Bitwarden Item 名は keitaro-yamaguchi / 他リポと同じ。
+import ブロックは `main.tf` に記載済み。トークンは `~/.config/cloudflare/terraform.fish`（テンプレ: [keitaro-yamaguchi `infra/secrets.example/cloudflare/`](https://github.com/keitaroooo/keitaro-yamaguchi/tree/main/infra/secrets.example/cloudflare)）。
