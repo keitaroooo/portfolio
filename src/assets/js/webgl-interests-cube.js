@@ -125,29 +125,17 @@ class InterestsCube {
             c.height = 256;
             const ctx = c.getContext('2d');
 
-            // 背景（mainのスタイルを参考: rgba(0,0,0,0.85) + border rgba(255,255,255,0.2)）
-            ctx.fillStyle = 'rgba(0, 0, 0, 0.9)';
+            ctx.fillStyle = '#f8f9fa';
             ctx.fillRect(0, 0, 256, 256);
 
-            // ボーダー（mainのborderに合わせた白い薄枠）
-            ctx.strokeStyle = 'rgba(255, 255, 255, 0.15)';
-            ctx.lineWidth = 3;
+            ctx.strokeStyle = '#cbd5e1';
+            ctx.lineWidth = 4;
             ctx.strokeRect(4, 4, 248, 248);
 
-            // 中央のグロー
-            const glow = ctx.createRadialGradient(128, 128, 0, 128, 128, 110);
-            glow.addColorStop(0, 'rgba(170, 143, 123, 0.12)');
-            glow.addColorStop(1, 'rgba(170, 143, 123, 0.0)');
-            ctx.fillStyle = glow;
-            ctx.fillRect(0, 0, 256, 256);
-
-            // テキスト
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
-            ctx.font = '600 32px "Josefin Sans", sans-serif';
-            ctx.shadowColor = 'rgba(170, 143, 123, 0.8)';
-            ctx.shadowBlur = 20;
-            ctx.fillStyle = '#ffffff';
+            ctx.font = '600 32px system-ui, sans-serif';
+            ctx.fillStyle = '#1a202c';
             ctx.fillText(text, 128, 128);
 
             const texture = gl.createTexture();
@@ -236,7 +224,7 @@ class InterestsCube {
             gl.activeTexture(gl.TEXTURE0);
             gl.bindTexture(gl.TEXTURE_2D, this.textures[i]);
             gl.uniform1i(this.uTexture, 0);
-            gl.uniform1f(this.uAlpha, 0.75);
+            gl.uniform1f(this.uAlpha, 1);
             gl.drawElements(gl.TRIANGLES, 6, gl.UNSIGNED_SHORT, i * 6 * 2);
         }
     }
