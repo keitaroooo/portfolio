@@ -1,4 +1,4 @@
-const CACHE_NAME = 'keitarooo-portfolio-v1';
+const CACHE_NAME = 'keitarooo-portfolio-v4';
 const urlsToCache = [
   '/',
   '/index.html',
@@ -7,6 +7,7 @@ const urlsToCache = [
   '/favicon.svg',
   '/icon.svg',
   '/assets/css/normalize.css',
+  '/assets/css/tokens.css',
   '/assets/css/style.css',
   '/assets/js/script.js',
   '/assets/js/webgl-fallback.js',

@@ -98,15 +98,19 @@
 
   <!-- type属性の一般的な使用法は，参照されるスタイルシートのタイプ (text/css など) の定義だが，
   CSS はウェブ上の唯一のスタイルシート言語であるため， type 属性を省略でき，それが実際に推奨される習慣になっている -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" />
   <!-- リセット用CSS -->
   <link rel="stylesheet" href="assets/css/normalize.css" />
+  <link rel="stylesheet" href="assets/css/tokens.css" />
   <!-- サイトで共通に使用するCSS -->
   <link rel="stylesheet" href="assets/css/style.css" />
   <!-- 印刷用のCSS -->
   <!-- <link rel="stylesheet" href="assets/css/print.css" media="print" /> -->
 
   <!-- ページやその周辺のユーザーインターフェイスに指定したカラーを適用 -->
-  <meta name="theme-color" content="#FF00FF" />
+  <meta name="theme-color" content="#f2f2f2" />
 
 </head>
 
@@ -115,7 +119,12 @@
 
   <!-- ページ上部のヘッダーエリア． -->
   <header class="header">
-    <!-- header -->
+    <div class="header__inner">
+      <a class="header__brand" href="/">
+        <img class="header__mark" src="favicon.svg" alt="" width="28" height="28" />
+        <span>Keitarooo</span>
+      </a>
+    </div>
   </header>
 
   <!-- グローバルナビゲーション．いわゆるメニューエリア． -->
@@ -138,36 +147,46 @@
       <span>O</span>
     </h1>
 
-    <h1>About</h1>
-    <p>🌱I’m currently learning mechanical engineering.</p>
-    <p>💻 I'm interested in electrical engineering and computer science.</p>
-    <h1>Interests</h1>
-    <div class="interests-cube-container">
-      <canvas id="interests-cube"></canvas>
-    </div>
-    <h1>Background</h1>
-    <h2>2020.4&ndash;</h2>
-    <p>Nishikawa Laboratory, Graduate School of Engineering Science, Osaka University</p>
-    <h2>2018.4&ndash;2020.3</h2>
-    <p>School of Engineering Science, Osaka University</p>
-    <h2>2013.4&ndash;2018.3</h2>
-    <p>National Institute of Technology, Akashi College</p>
-    <h1>Skills</h1>
-    <ul>
-      <li>3D CAD</li>
-      <li>C/C++</li>
-      <li>R</li>
-      <li>Python</li>
-      <li>HTML, JavaScript, CSS</li>
-      <li>React</li>
-      <li>Ruby</li>
-      <li>Docker</li>
-    </ul>
-    <h1>Works</h1>
-    <p><a href="https://techblog.keitaroooo.com" target="_blank" rel="noopener">Tech Blog</a></p>
-    <p><a href="https://blog.keitaroooo.com" target="_blank" rel="noopener">Blog</a></p>
-    <p><a href="https://play.google.com/store/apps/details?id=com.Keitarooo.maze&hl=ja" target="_blank"
-        rel="noopener">Huge Maze</a></p>
+    <section class="section">
+      <h1>About</h1>
+      <p>🌱I’m currently learning mechanical engineering.</p>
+      <p>💻 I'm interested in electrical engineering and computer science.</p>
+    </section>
+    <section class="section">
+      <h1>Interests</h1>
+      <div class="interests-cube-container">
+        <canvas id="interests-cube"></canvas>
+      </div>
+    </section>
+    <section class="section">
+      <h1>Background</h1>
+      <h2>2020.4&ndash;</h2>
+      <p>Nishikawa Laboratory, Graduate School of Engineering Science, Osaka University</p>
+      <h2>2018.4&ndash;2020.3</h2>
+      <p>School of Engineering Science, Osaka University</p>
+      <h2>2013.4&ndash;2018.3</h2>
+      <p>National Institute of Technology, Akashi College</p>
+    </section>
+    <section class="section">
+      <h1>Skills</h1>
+      <ul>
+        <li>3D CAD</li>
+        <li>C/C++</li>
+        <li>R</li>
+        <li>Python</li>
+        <li>HTML, JavaScript, CSS</li>
+        <li>React</li>
+        <li>Ruby</li>
+        <li>Docker</li>
+      </ul>
+    </section>
+    <section class="section">
+      <h1>Works</h1>
+      <p><a href="https://techblog.keitaroooo.com" target="_blank" rel="noopener">Tech Blog</a></p>
+      <p><a href="https://blog.keitaroooo.com" target="_blank" rel="noopener">Blog</a></p>
+      <p><a href="https://play.google.com/store/apps/details?id=com.Keitarooo.maze&hl=ja" target="_blank"
+          rel="noopener">Huge Maze</a></p>
+    </section>
   </main>
 
   <!-- ページ下部のフッターエリア． -->
