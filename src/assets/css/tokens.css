@@ -1,0 +1,16 @@
+/* Copied from @digital-go-jp/design-tokens@2.1.0 tokens-simple.css — tokens used on this site only. */
+:root {
+  --color-primitive-blue-900: #0017c1;
+  --color-primitive-blue-1000: #00118f;
+  --color-primitive-green-800: #197a4b;
+  --color-primitive-yellow-300: #ffd43d;
+  --color-neutral-white: #ffffff;
+  --color-neutral-black: #000000;
+  --color-neutral-solid-gray-50: #f2f2f2;
+  --color-neutral-solid-gray-420: #949494;
+  --color-neutral-solid-gray-536: #767676;
+  --color-neutral-solid-gray-700: #4d4d4d;
+  --color-neutral-solid-gray-900: #1a1a1a;
+  --font-family-sans: "Noto Sans JP", sans-serif;
+  --color-key-900: var(--color-primitive-green-800);
+}

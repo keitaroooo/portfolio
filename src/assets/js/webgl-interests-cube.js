@@ -125,17 +125,17 @@ class InterestsCube {
             c.height = 256;
             const ctx = c.getContext('2d');
 
-            ctx.fillStyle = '#f8f9fa';
+            ctx.fillStyle = '#ffffff';
             ctx.fillRect(0, 0, 256, 256);
 
-            ctx.strokeStyle = '#cbd5e1';
+            ctx.strokeStyle = '#197a4b';
             ctx.lineWidth = 4;
             ctx.strokeRect(4, 4, 248, 248);
 
             ctx.textAlign = 'center';
             ctx.textBaseline = 'middle';
-            ctx.font = '600 32px system-ui, sans-serif';
-            ctx.fillStyle = '#1a202c';
+            ctx.font = '700 32px "Noto Sans JP", sans-serif';
+            ctx.fillStyle = '#1a1a1a';
             ctx.fillText(text, 128, 128);
 
             const texture = gl.createTexture();
@@ -272,5 +272,10 @@ class InterestsCube {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-    new InterestsCube();
+    const start = () => new InterestsCube();
+    if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(start);
+    } else {
+        start();
+    }
 });
